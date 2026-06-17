@@ -1,0 +1,30 @@
+flowchart LR
+    subgraph publicUC [Public_Customer_No_Login]
+        UC01[Browse_Catalog]
+        UC02[Search_Filter]
+        UC03[View_Product_Detail]
+        UC04[Register]
+        UC05[Login]
+    end
+    subgraph authUC [Customer_Login_Required]
+        UC06[Add_To_Cart]
+        UC07[Customize_Product]
+        UC08[Checkout_Pay]
+        UC09[Order_Dashboard]
+        UC10[B2B_Application]
+        UC11[Support_Message]
+        UC12[Resolve_Ticket]
+    end
+    Customer((Customer))
+    Customer --> UC01
+    Customer --> UC02
+    Customer --> UC03
+    Customer --> UC04
+    Customer --> UC05
+    Customer --> UC06
+    Customer --> UC07
+    Customer --> UC08
+    Customer --> UC09
+    Customer --> UC10
+    Customer --> UC11
+    Customer --> UC12

@@ -1,0 +1,10 @@
+flowchart TD
+    Customer[Customer] -->|1_Order_Request| P1[Process_Order]
+    P1 -->|2_Order_Record| D1[(Orders_DB)]
+    P1 -->|3_Production_Queue| P2[Process_Production]
+    P2 -->|4_Material_Request| P3[Process_Inventory]
+    P3 -->|5_Stock_Update| D2[(Inventory_DB)]
+    P2 -->|6_Serial_Number| D3[(Production_DB)]
+    P2 -->|7_Ready_Notice| P4[Process_Logistics]
+    P4 -->|8_Delivery_Note| D4[(Logistics_DB)]
+    P4 -->|9_Confirmation| Customer

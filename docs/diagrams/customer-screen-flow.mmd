@@ -1,0 +1,14 @@
+flowchart TD
+    PublicHome[Public_Home_Web_Store] --> Catalog[Browse_Catalog]
+    Catalog --> Detail[Product_Detail]
+    Detail -->|Add_To_Cart| LoginGate{Login_Required}
+    LoginGate -->|Not_Logged_In| LoginDialog[Login_Register_Dialog]
+    LoginGate -->|Logged_In| Customize[Customization]
+    LoginDialog -->|Success| Customize
+    LoginDialog -->|Cancel| Catalog
+    Customize --> Cart[Shopping_Cart]
+    Cart --> Checkout[Checkout_Wizard]
+    Checkout --> Receipt[Receipt]
+    Receipt --> PublicHome
+    PublicHome -->|Sign_In| Account[Account_Dashboard]
+    PublicHome -->|Sign_In| Support[Support_Mailbox]

@@ -1,0 +1,7 @@
+flowchart TD
+    ProdClerk[Production_Clerk] -->|1_Material_Request| P1[Process_Material_Request]
+    P1 -->|2_Queue| D1[(Requests_Queue)]
+    InvStaff[Inventory_Staff] -->|3_Review| P1
+    P1 -->|4_Purchase_Order| Supplier[Supplier]
+    Supplier -->|5_Delivery| P2[Receive_Materials]
+    P2 -->|6_Stock_Update| D2[(Inventory_DB)]

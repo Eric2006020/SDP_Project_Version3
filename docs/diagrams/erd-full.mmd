@@ -1,0 +1,306 @@
+erDiagram
+    ROLES ||--o{ USERS : assigns
+    USERS ||--o| CUSTOMERS : authenticates
+    USERS ||--o{ SUPPORT_MESSAGES : sends_as_staff
+    CUSTOMERS ||--o{ CUSTOMER_ADDRESSES : has
+    CUSTOMERS ||--o{ B2B_APPLICATIONS : submits
+    CUSTOMERS ||--o{ ORDERS : places
+    CUSTOMERS ||--o{ SUPPORT_TICKETS : opens
+    PRODUCT_CATEGORIES ||--o{ PRODUCTS : contains
+    PRODUCTS ||--o{ PRODUCT_OPTIONS : offers
+    PRODUCTS ||--o{ ORDER_ITEMS : ordered_as
+    ORDERS ||--|{ ORDER_ITEMS : contains
+    ORDERS ||--o| PAYMENTS : settled_by
+    ORDERS ||--o| DELIVERIES : fulfilled_by
+    ORDER_ITEMS ||--o{ ORDER_ITEM_OPTIONS : customized_with
+    ORDER_ITEMS ||--o{ PRODUCTION_STEP_LOGS : tracked_by
+    ORDER_ITEMS ||--o| SERIAL_NUMBERS : assigned
+    MATERIALS ||--o{ INVENTORY_STOCK : stored_as
+    MATERIALS ||--o{ MATERIAL_REQUESTS : requested_in
+    MATERIAL_REQUESTS ||--o{ MATERIAL_REQUEST_ITEMS : lists
+    ORDERS ||--o{ MATERIAL_REQUESTS : triggers
+    TRANSFER_FORMS ||--|{ TRANSFER_FORM_ITEMS : contains
+    MATERIALS ||--o{ TRANSFER_FORM_ITEMS : moved_as
+    PRODUCTS ||--o{ TRANSFER_FORM_ITEMS : moved_as_product
+    ORDERS ||--o{ TRANSFER_FORMS : references
+    DELIVERIES ||--o| DELIVERY_NOTES : documented_by
+    DELIVERY_NOTES ||--|{ DELIVERY_NOTE_ITEMS : lists
+    DELIVERIES ||--o| DELIVERY_CONFIRMATIONS : closed_by
+    SUPPORT_TICKETS ||--|{ SUPPORT_MESSAGES : contains
+    SUPPORT_TICKETS ||--o| ORDERS : linked_to
+    DELIVERY_TIME_SLOTS ||--o{ DELIVERIES : scheduled_in
+
+    ROLES {
+        int role_id PK
+        varchar role_name UK
+        varchar description
+    }
+
+    USERS {
+        int user_id PK
+        int role_id FK
+        varchar email UK
+        varchar password_hash
+        varchar full_name
+        varchar phone
+        boolean is_active
+        int failed_login_count
+        datetime locked_until
+        datetime created_at
+    }
+
+    CUSTOMERS {
+        int customer_id PK
+        int user_id FK UK
+        enum tier
+        enum b2b_status
+        varchar company_name
+        datetime b2b_approved_at
+        int approved_by_user_id FK
+    }
+
+    CUSTOMER_ADDRESSES {
+        int address_id PK
+        int customer_id FK
+        enum address_type
+        varchar line1
+        varchar line2
+        varchar city
+        varchar region
+        varchar postal_code
+        boolean is_default_billing
+        boolean is_default_shipping
+    }
+
+    B2B_APPLICATIONS {
+        int application_id PK
+        int customer_id FK
+        varchar company_name
+        enum status
+        varchar reject_reason
+        datetime applied_at
+        datetime reviewed_at
+        int reviewed_by_user_id FK
+    }
+
+    PRODUCT_CATEGORIES {
+        int category_id PK
+        varchar name UK
+        varchar description
+        int display_order
+    }
+
+    PRODUCTS {
+        int product_id PK
+        int category_id FK
+        varchar sku UK
+        varchar name
+        text description
+        decimal base_price
+        varchar image_path
+        boolean is_customizable
+        boolean is_active
+    }
+
+    PRODUCT_OPTIONS {
+        int option_id PK
+        int product_id FK
+        enum option_type
+        varchar option_name
+        varchar option_value
+        decimal price_delta
+    }
+
+    ORDERS {
+        int order_id PK
+        varchar order_number UK
+        int customer_id FK
+        enum status
+        decimal subtotal
+        decimal discount_amount
+        decimal other_charges
+        decimal total
+        datetime order_date
+        datetime updated_at
+    }
+
+    ORDER_ITEMS {
+        int order_item_id PK
+        int order_id FK
+        int product_id FK
+        int quantity
+        decimal unit_price
+        decimal discount
+        decimal line_total
+        enum production_status
+    }
+
+    ORDER_ITEM_OPTIONS {
+        int order_item_option_id PK
+        int order_item_id FK
+        int option_id FK
+        varchar selected_value
+        decimal price_delta
+    }
+
+    PAYMENTS {
+        int payment_id PK
+        int order_id FK UK
+        enum payment_method
+        enum payment_status
+        decimal amount_paid
+        varchar transaction_ref
+        datetime paid_at
+    }
+
+    PRODUCTION_STEP_LOGS {
+        int step_log_id PK
+        int order_item_id FK
+        int step_number
+        varchar step_name
+        enum status
+        datetime started_at
+        datetime completed_at
+        int completed_by_user_id FK
+    }
+
+    SERIAL_NUMBERS {
+        int serial_id PK
+        int order_item_id FK UK
+        varchar serial_code UK
+        datetime generated_at
+    }
+
+    MATERIALS {
+        int material_id PK
+        varchar material_code UK
+        varchar name
+        varchar unit
+        decimal replenishment_threshold
+        boolean is_active
+    }
+
+    INVENTORY_STOCK {
+        int stock_id PK
+        int material_id FK
+        enum stock_type
+        decimal quantity_on_hand
+        varchar warehouse_location
+        datetime last_updated
+    }
+
+    MATERIAL_REQUESTS {
+        int request_id PK
+        varchar request_number UK
+        int order_id FK
+        int requested_by_user_id FK
+        enum urgency
+        date required_by_date
+        enum status
+        datetime created_at
+    }
+
+    MATERIAL_REQUEST_ITEMS {
+        int request_item_id PK
+        int request_id FK
+        int material_id FK
+        decimal quantity_requested
+        decimal quantity_fulfilled
+    }
+
+    TRANSFER_FORMS {
+        int transfer_id PK
+        varchar transfer_number UK
+        int order_id FK
+        varchar production_id
+        enum transfer_type
+        varchar source_location
+        varchar destination_location
+        enum status
+        int requested_by_user_id FK
+        int approved_by_user_id FK
+        int received_by_user_id FK
+        datetime issue_date
+        datetime approved_at
+        text comments
+    }
+
+    TRANSFER_FORM_ITEMS {
+        int transfer_item_id PK
+        int transfer_id FK
+        int material_id FK
+        int product_id FK
+        varchar description
+        decimal quantity
+        varchar unit
+    }
+
+    DELIVERIES {
+        int delivery_id PK
+        int order_id FK UK
+        int shipping_address_id FK
+        enum delivery_method
+        int time_slot_id FK
+        date scheduled_date
+        datetime dispatch_date
+        enum status
+    }
+
+    DELIVERY_TIME_SLOTS {
+        int time_slot_id PK
+        varchar slot_label
+        time start_time
+        time end_time
+        int max_orders
+        boolean is_active
+    }
+
+    DELIVERY_NOTES {
+        int delivery_note_id PK
+        varchar note_number UK
+        int delivery_id FK UK
+        int customer_id FK
+        datetime dispatch_date
+        datetime generated_at
+        int generated_by_user_id FK
+    }
+
+    DELIVERY_NOTE_ITEMS {
+        int delivery_note_item_id PK
+        int delivery_note_id FK
+        int order_item_id FK
+        int quantity_ordered
+        int quantity_delivered
+        int quantity_outstanding
+    }
+
+    DELIVERY_CONFIRMATIONS {
+        int confirmation_id PK
+        int delivery_id FK UK
+        varchar received_by_name
+        boolean signature_recorded
+        boolean stamp_recorded
+        datetime confirmed_at
+        int confirmed_by_user_id FK
+    }
+
+    SUPPORT_TICKETS {
+        int ticket_id PK
+        varchar ticket_number UK
+        int customer_id FK
+        int order_id FK
+        varchar subject
+        enum status
+        datetime opened_at
+        datetime closed_at
+    }
+
+    SUPPORT_MESSAGES {
+        int message_id PK
+        int ticket_id FK
+        int sender_user_id FK
+        int sender_customer_id FK
+        text body
+        boolean is_staff_reply
+        datetime sent_at
+    }

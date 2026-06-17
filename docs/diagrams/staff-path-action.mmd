@@ -1,0 +1,19 @@
+flowchart LR
+    subgraph pathExample [Staff_Path_Represents_Action]
+        P1["PLF Management"]
+        P2["Support"]
+        P3["Inbox"]
+        P4["Order_12345"]
+        P5["Adjust_Delivery"]
+        P1 --> P2 --> P3 --> P4 --> P5
+    end
+
+    subgraph toolbar [Context_Actions_at_Path]
+        Reply[Reply_Message]
+        OpenOrder[Open_Linked_Order]
+        Save[Save_Changes]
+    end
+
+    P5 --> Reply
+    P5 --> OpenOrder
+    P5 --> Save

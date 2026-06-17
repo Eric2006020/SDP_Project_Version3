@@ -1,17 +1,19 @@
+using System;
+using System.Windows.Forms;
+using SDP_V3.UI.Forms; // Add this line back in!
+
 namespace SDP_V3
 {
     internal static class Program
     {
-        /// <summary>
-        ///  The main entry point for the application.
-        /// </summary>
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+
+            // Launches your main shell
+            // Launches the public Storefront first!
+            Application.Run(new MainFrame());
         }
     }
 }

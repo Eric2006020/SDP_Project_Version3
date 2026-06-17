@@ -1,0 +1,31 @@
+flowchart LR
+    subgraph staffUC [Staff_All_Login_Required]
+        UC01[Staff_Login]
+        UC02[Approve_Reject_B2B]
+        UC03[Reply_Support]
+        UC04[Edit_Order_From_Ticket]
+        UC05[Send_To_Production]
+        UC06[Track_Production]
+        UC07[Submit_Material_Request]
+        UC08[Process_Material_Request]
+        UC09[Authorize_Transfer]
+        UC10[Schedule_Dispatch]
+        UC11[Confirm_Delivery]
+        UC12[View_AR_AP]
+    end
+    CS((CS_Staff))
+    Prod((Production_Clerk))
+    Inv((Inventory_Staff))
+    Log((Logistics_Staff))
+    Fin((Finance_Staff))
+    CS --> UC02
+    CS --> UC03
+    CS --> UC04
+  CS --> UC05
+    Prod --> UC06
+    Prod --> UC07
+    Inv --> UC08
+    Inv --> UC09
+    Log --> UC10
+    Log --> UC11
+    Fin --> UC12

@@ -1,13 +1,14 @@
 # Premium Living Furniture Co. Ltd. — Management System
 
-A centralized C# Windows Forms (WinForms) ERP platform replacing fragmented departmental systems for a furniture retailer operating **200 physical stores**.
+A centralized C# Windows Forms (WinForms) platform replacing fragmented departmental systems for a furniture retailer operating **200 physical stores**.
 
 ## Overview
 
 | | |
 |---|---|
-| **Customer Front-End** | Modern, touch-friendly kiosk/desktop app for browsing, customizing, ordering furniture, and managing accounts |
-| **Staff Back-End** | Dashboard-style ERP for administration, production, inventory, logistics, finance, and customer support |
+| **Public Store** | Web-store-style browse experience — no login required |
+| **Customer Shell** | Login required for cart, checkout, account, and support (in-store kiosk) |
+| **Staff Shell** | All management functions login required; Windows path-based action UI |
 | **Database** | Centralized MySQL 8.0 — single source of truth across all stores |
 
 ## Tech Stack
@@ -16,73 +17,97 @@ A centralized C# Windows Forms (WinForms) ERP platform replacing fragmented depa
 |---|---|
 | Language | C# 12.0 |
 | Runtime | .NET 8.0 (LTS) |
-| UI Framework | Windows Forms |
+| UI Framework | Windows Forms (modern web-style custom controls) |
 | Database | MySQL 8.0 |
 | Data Access | ADO.NET + MySqlConnector |
 | Auth | BCrypt password hashing |
-| Logging | Serilog / NLog |
-| DI | Microsoft.Extensions.DependencyInjection |
-| PDF | iTextSharp / PdfSharp |
+| Logging | Serilog |
 
 ## Solution Structure
 
 ```
 SDP_V3.sln
-├── PLF.Core/                    # Shared Class Library
-│   ├── Entities/                #   POCO entity classes
-│   ├── DataAccess/              #   Repository classes (ADO.NET)
-│   ├── BusinessLogic/           #   Business rule engines
-│   └── Utilities/               #   Serial number generator, validators, helpers
-├── PLF.CustomerApp/             # Customer Front-End (WinForms)
-│   ├── Forms/
-│   ├── UserControls/
-│   └── Resources/
-└── PLF.StaffApp/                # Staff Back-End ERP (WinForms)
+└── PLF.App/                         # Single WinForms application
     ├── Forms/
+    │   ├── PublicHomeForm.cs        # Web-store landing (no login)
+    │   ├── LoginForm.cs             # Customer & staff login
+    │   ├── Customer/                # Post-login customer shell
+    │   └── Staff/                   # Post-login staff shell
     ├── UserControls/
-    │   ├── DashboardCards/      #   Reusable KPI summary cards
-    │   ├── BreadcrumbBar/       #   Explorer-style navigation path viewer
-    │   ├── FlowProgressBar/     #   Sequential workflow step indicator
-    │   └── ModernSidebar/       #   Collapsible icon+label sidebar
-    └── Resources/
+    │   ├── Modern/                  # Shared web-style controls
+    │   ├── PathBar/                 # Windows path action breadcrumb
+    │   ├── ModuleTree/              # Staff sidebar navigation
+    │   └── Catalog/                 # Shared product gallery
+    ├── Services/                    # Auth, shell router, business logic
+    └── DataAccess/                  # MySQL repositories
 ```
+
+## Authentication Model
+
+| Zone | Login Required | Actions |
+|---|---|---|
+| **Public web store** | No | Browse catalog, search, filter, view product details |
+| **Customer protected** | Yes | Add to cart, cart, checkout, account, support mailbox |
+| **Staff management** | Yes (always) | All ERP modules — B2B, orders, production, inventory, logistics, finance, CS |
+
+When a guest taps **Add to Cart** (or other protected action), a login/register dialog appears. They can sign in or continue browsing.
 
 ## Features
 
-### Customer Front-End
+### Public Store (Pre-Login)
 
-- **Account Management** — Register, login, B2B corporate application, profile with saved addresses
-- **Product Catalog** — Visual gallery with filtering, search, and category browsing
-- **Customization Engine** — Configure dimensions, materials, colours, upholstery with real-time pricing
-- **Shopping Cart** — Add/remove items; automatic B2B bulk discount when cart exceeds threshold
-- **Checkout Wizard** — Address auto-fill → Delivery method → Date/time slot → Payment → Receipt
-- **Support Mailbox** — Compose messages, view replies, manage ticket lifecycle
+- Web-store landing page with featured products and categories
+- Full catalog browse, search, and filter
+- Product detail view (read-only customization preview)
 
-### Staff Back-End (ERP)
+### Customer Shell (Post-Login)
+
+- Account registration, B2B corporate application, profile and saved addresses
+- Add to cart with customization engine and real-time pricing
+- B2B bulk discount when cart exceeds threshold
+- Checkout wizard: Address → Delivery → Slot → Payment → Receipt
+- Support mailbox with ticket lifecycle
+
+### Staff Shell — Windows Path Action UI
+
+Staff workflows use a **Windows Explorer-style path bar** where each segment represents the **current action**:
+
+```
+PLF Management / Support / Inbox / Order #1042 / Adjust Delivery Date
+```
+
+| Zone | Purpose |
+|---|---|
+| Left TreeView | Department modules (Clients, Sales, Production, Inventory, Logistics, Finance, Support, Catalog) |
+| Path bar | Shows action workflow; click segments to navigate up |
+| Toolbar | Context actions for current path (Approve, Reply, Generate Delivery Note, etc.) |
+| Main pane | DataGridView or detail form |
 
 | Module | Capabilities |
 |---|---|
-| **Clients** | B2B approval workflow (approve/reject with reason) |
-| **Orders** | Order processing, send to production, status tracking |
-| **Production** | 8-step tracking (Tapping → Cutting → F-Jointing → Drilling → Sanding → Painting → Varnishing → Drying), auto serial number generation (`AA0000001`) |
-| **Inventory** | Raw materials & finished goods monitoring, low-stock red alerts, material procurement requests, digital transfer forms with authorization |
-| **Logistics** | Master delivery schedule, shipment tracking, delivery note generation, delivery confirmation via signed reply slip |
-| **Finance** | Accounts receivable & accounts payable dashboards with overdue highlighting |
-| **Support** | CS mailbox with conversation threads, linked order launch for instant adjustments |
+| **Clients** | B2B approval workflow |
+| **Orders** | Order processing, send to production |
+| **Production** | 8-step tracking, auto serial number (`AA0000001`) |
+| **Inventory** | Stock monitoring, material requests, transfer forms |
+| **Logistics** | Delivery schedule, delivery notes, reply-slip confirmation |
+| **Finance** | Accounts receivable and payable |
+| **Support** | CS mailbox, linked order editing |
+| **Catalog** | Shared product browse (same data as public store) |
 
 ## UI Design
 
-### Customer App — Modern & Sleek
-- Borderless, flat-design windows, touch-friendly (48×48 px min targets)
-- Large product imagery, card-based layouts, wizard-style checkout
-- Target: **≤ 5 clicks** from product page to purchase completion
+### Customer — Modern Web-Store Kiosk (§4.2)
+- Borderless fullscreen (`FormBorderStyle = None`), flat card-based layout
+- Public browse without login; login gate on protected actions
+- Linear flow: Gallery → Customization → Slide-out Cart → Checkout Wizard
+- Touch targets min 48×48 px; target ≤ 5 clicks to purchase (after login)
 
-### Staff App — Modern Web Dashboard
-- Collapsible sidebar navigation with role-based module visibility
-- KPI summary cards (e.g., "12 Pending B2B", "45 In Production", "8 Low Stock")
-- **Breadcrumb Path Bar** — Explorer-style clickable path viewer for one-touch back-navigation
-- **Flow Progress Bar** — Visual step indicator during multi-step workflows
-- Target: **≤ 3 clicks** to complete any single workflow
+### Staff — Path-Based SaaS Dashboard (§4.3)
+- Collapsible sidebar with module iconography
+- Interactive breadcrumb trail for action workflow navigation
+- Contextual action ribbon; styled data grids; colour-coded status pills
+- Single-window SPA-style `UserControl` swapping (§4.4)
+- Target ≤ 3 clicks per workflow
 
 ## Prerequisites
 
@@ -93,79 +118,40 @@ SDP_V3.sln
 
 ## Quick Start
 
-### 1. Clone
-
 ```bash
 git clone <repository-url>
-cd SDP_V3
-```
-
-### 2. Database Setup
-
-Create the MySQL database and run the schema script:
-
-```sql
-CREATE DATABASE plf_management CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-```
-
-*(Schema migration scripts and seed data are located in `PLF.Core/DataAccess/Schema/`)*
-
-### 3. Configure Connection String
-
-Edit `appsettings.json` in both `PLF.CustomerApp/` and `PLF.StaffApp/`:
-
-```json
-{
-  "ConnectionStrings": {
-    "Default": "Server=localhost;Port=3306;Database=plf_management;User=root;Password=your_password;"
-  }
-}
-```
-
-### 4. Build & Run
-
-```bash
-# Restore dependencies
+cd SDP_Project_Version3
 dotnet restore
-
-# Build
 dotnet build
-
-# Run Customer App
-dotnet run --project PLF.CustomerApp
-
-# Run Staff App
-dotnet run --project PLF.StaffApp
+dotnet run --project SDP_V3
 ```
-
-Or open `SDP_V3.sln` in Visual Studio 2022 and press **F5**.
 
 ## Key Business Rules
 
 | Rule | Description |
 |---|---|
-| B2B Discount | Auto-applied when B2B customer cart subtotal ≥ configurable threshold |
-| Serial Numbers | Format `[A-Z]{2}[0-9]{7}`, generated at production Step 1, unique system-wide |
-| Production Order | Steps 1–8 must be sequential; no skipping permitted |
-| Transfer Forms | Require authorization before inventory is adjusted |
-| Delivery Confirmation | Order marked "Closed" only after signed reply slip is received |
-| Session Timeout | Staff: 30 min inactivity; Customer kiosk: 60 min |
-| Account Lockout | 5 failed login attempts → 15-minute lock |
-
-## User Roles
-
-| Role | Access |
-|---|---|
-| **Admin** | All modules |
-| **CS Staff** | Support, Clients (view), Orders (view) |
-| **Production Clerk** | Production, Material Requests |
-| **Inventory Staff** | Inventory (full), Production (view) |
-| **Logistics Staff** | Logistics, Ready for Delivery |
-| **Finance Staff** | Finance, Orders (view) |
+| Login gate | Cart, checkout, account, support require customer login; catalog browse is public |
+| Staff login | All management functions require staff credentials |
+| B2B discount | Auto-applied when B2B cart subtotal ≥ threshold |
+| Serial numbers | Format `[A-Z]{2}[0-9]{7}`, unique system-wide |
+| Production order | Steps 1–8 sequential; no skipping |
+| Transfer forms | Require authorization before stock adjustment |
+| Delivery confirmation | Order closed only after signed reply slip |
 
 ## Documentation
 
-- [Software Requirements Specification (SRS)](docs/SRS_Report.md) — Complete IEEE 830-style specification with all 38 functional requirements, database schema, UI/UX guidelines, and non-functional requirements.
+- [Software Requirements Specification (SRS)](docs/SRS_Report.md) — Requirements, UI specs, functional requirements
+- [SRS Word Report](docs/SRS_Report.docx) / [v1.1](docs/SRS_Report_v1.1.docx) — HKIT Stage 1 submission
+- [Implementation Plan](docs/Implementation_Plan.md) — 6-phase build guide (N-tier, UserControl SPA, navigation engine)
+- [Database Schema](docs/database/schema.sql) — MySQL DDL (Phase 1)
+- [Full ERD](docs/diagrams/erd-full.mmd) — Entity-relationship diagram (all tables)
+- Diagram sources: `docs/diagrams/*.mmd`
+
+Regenerate Word document:
+
+```bash
+py -3 docs/build_srs_docx.py
+```
 
 ## License
 

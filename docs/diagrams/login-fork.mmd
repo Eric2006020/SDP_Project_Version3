@@ -1,0 +1,16 @@
+flowchart TD
+    Start([Application_Start]) --> Entry{Entry_Point}
+    Entry -->|Kiosk_or_Desktop| PublicHome[Public_Home_Catalog]
+    Entry -->|Staff_PC| StaffLogin[Staff_Login_Required]
+    PublicHome --> Browse[Browse_Products_Filters]
+    Browse --> Action{Protected_Action}
+    Action -->|View_Only| Browse
+    Action -->|Add_To_Cart_Checkout_Account_Support| CustLogin[Customer_Login_Register]
+    CustLogin -->|Success| CustShell[Customer_Shell]
+    CustLogin -->|Cancel| PublicHome
+    CustShell --> Browse
+    StaffLogin -->|Success| StaffShell[Staff_Management_Shell]
+    StaffLogin -->|Fail| StaffLogin
+    StaffShell --> PathUI[Windows_Path_Action_UI]
+    CustShell --> MySQL[(MySQL)]
+    StaffShell --> MySQL

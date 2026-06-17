@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\SDP_Project_Version3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\forms\\loginmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\forms\\loginmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\views\\loginview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\loginview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|C:\\Users\\user\\SDP_Project_Version3\\sdp_v3\\ui\\forms\\loginmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\forms\\loginmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|C:\\Users\\user\\SDP_Project_Version3\\sdp_v3\\ui\\forms\\mainframe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\forms\\mainframe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\forms\\mainframe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\forms\\mainframe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\models\\entities\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\models\\entities\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\views\\publichomeview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\publichomeview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|C:\\Users\\user\\SDP_Project_Version3\\sdp_v3\\ui\\views\\publichomeview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\publichomeview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\views\\shoppingcartview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\shoppingcartview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\views\\accountdashboardview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\accountdashboardview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\views\\supportmailboxview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\supportmailboxview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\views\\productcatalogview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\productcatalogview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\models\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\models\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\models\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\models\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\models\\entities\\supportticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\models\\entities\\supportticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|C:\\Users\\user\\SDP_Project_Version3\\sdp_v3\\ui\\views\\shoppingcartview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\shoppingcartview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\components\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\components\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\views\\b2bapprovalview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\b2bapprovalview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|C:\\Users\\user\\SDP_Project_Version3\\sdp_v3\\ui\\views\\b2bapprovalview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\b2bapprovalview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\views\\productdetailview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\productdetailview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\views\\storecatalogview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\storecatalogview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|C:\\Users\\user\\SDP_Project_Version3\\sdp_v3\\ui\\views\\storecatalogview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\views\\storecatalogview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\dal\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\dal\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\ui\\components\\modernbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\ui\\components\\modernbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|c:\\users\\user\\sdp_project_version3\\sdp_v3\\dal\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8991C284-4D94-4C8A-9010-6F6BC0453E9C}|SDP_V3\\SDP_V3.csproj|solutionrelative:sdp_v3\\dal\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 27,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginView.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\LoginView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\LoginView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\LoginView.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\LoginView.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAD4vxMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T18:16:35.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainFrame.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Forms\\MainFrame.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Forms\\MainFrame.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Forms\\MainFrame.cs [Design]",
+              "RelativeToolTip": "SDP_V3\\UI\\Forms\\MainFrame.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T18:14:25.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginModal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Forms\\LoginModal.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Forms\\LoginModal.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Forms\\LoginModal.cs [Design]",
+              "RelativeToolTip": "SDP_V3\\UI\\Forms\\LoginModal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:56:58.92Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PublicHomeView.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\PublicHomeView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\PublicHomeView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\PublicHomeView.cs [Design]",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\PublicHomeView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:50:48.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ShoppingCartView.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\ShoppingCartView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\ShoppingCartView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\ShoppingCartView.cs [Design]",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\ShoppingCartView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:42:15.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductDetailView.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\ProductDetailView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\ProductDetailView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\ProductDetailView.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\ProductDetailView.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:31:36.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SupportMailboxView.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\SupportMailboxView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\SupportMailboxView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\SupportMailboxView.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\SupportMailboxView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:25:12.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountDashboardView.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\AccountDashboardView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\AccountDashboardView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\AccountDashboardView.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\AccountDashboardView.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:24:58.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShoppingCartView.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\ShoppingCartView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\ShoppingCartView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\ShoppingCartView.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\ShoppingCartView.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAA3wFIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:23:14.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StoreCatalogView.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\StoreCatalogView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\StoreCatalogView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\StoreCatalogView.cs [Design]",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\StoreCatalogView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:16:29.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StoreCatalogView.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\StoreCatalogView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\StoreCatalogView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\StoreCatalogView.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\StoreCatalogView.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAiwHsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:09:58.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PublicHomeView.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\PublicHomeView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\PublicHomeView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\PublicHomeView.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\PublicHomeView.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAcwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:25:39.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginModal.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Forms\\LoginModal.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Forms\\LoginModal.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Forms\\LoginModal.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Forms\\LoginModal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:22:48.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Repositories.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\DAL\\Repositories.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\DAL\\Repositories.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\DAL\\Repositories.cs",
+              "RelativeToolTip": "SDP_V3\\DAL\\Repositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:22:23.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SessionManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\SessionManager.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\Models\\Entities\\SessionManager.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\SessionManager.cs",
+              "RelativeToolTip": "SDP_V3\\Models\\Entities\\SessionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:22:04.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductCatalogView.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\ProductCatalogView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\ProductCatalogView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\ProductCatalogView.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\ProductCatalogView.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:12:38.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "B2BApprovalView.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\B2BApprovalView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\B2BApprovalView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\B2BApprovalView.cs [Design]",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\B2BApprovalView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:03:19.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "B2BApprovalView.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\B2BApprovalView.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Views\\B2BApprovalView.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Views\\B2BApprovalView.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Views\\B2BApprovalView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:02:15.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainFrame.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Forms\\MainFrame.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Forms\\MainFrame.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Forms\\MainFrame.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Forms\\MainFrame.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAwwGwAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:57:53.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ThemeManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Components\\ThemeManager.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Components\\ThemeManager.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Components\\ThemeManager.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Components\\ThemeManager.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:57:15.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ModernButton.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Components\\ModernButton.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\UI\\Components\\ModernButton.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\UI\\Components\\ModernButton.cs",
+              "RelativeToolTip": "SDP_V3\\UI\\Components\\ModernButton.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:51:40.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\DAL\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\DAL\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\DAL\\DatabaseHelper.cs",
+              "RelativeToolTip": "SDP_V3\\DAL\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:47:41.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SupportTicket.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\SupportTicket.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\Models\\Entities\\SupportTicket.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\SupportTicket.cs",
+              "RelativeToolTip": "SDP_V3\\Models\\Entities\\SupportTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:45:36.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\Models\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "SDP_V3\\Models\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:45:12.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\Models\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\Order.cs",
+              "RelativeToolTip": "SDP_V3\\Models\\Entities\\Order.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:42:10.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\Models\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\Product.cs",
+              "RelativeToolTip": "SDP_V3\\Models\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:41:36.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\Models\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Models\\Entities\\User.cs",
+              "RelativeToolTip": "SDP_V3\\Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:40:38.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Program.cs",
+              "RelativeDocumentMoniker": "SDP_V3\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\SDP_Project_Version3\\SDP_V3\\Program.cs",
+              "RelativeToolTip": "SDP_V3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:38:53.292Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

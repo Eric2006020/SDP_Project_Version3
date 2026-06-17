@@ -1,0 +1,26 @@
+flowchart TB
+    subgraph external [External Actors]
+        Customer[Customer_B2C_B2B]
+        CSStaff[CS_Staff]
+        ProdClerk[Production_Clerk]
+        InvStaff[Inventory_Staff]
+        LogStaff[Logistics_Staff]
+        FinStaff[Finance_Staff]
+        Admin[Administrator]
+        Supplier[Material_Supplier]
+    end
+
+    subgraph system [PLF_Management_System]
+        App[Unified_WinForms_App]
+        DB[(MySQL_Database)]
+        App --> DB
+    end
+
+    Customer -->|Browse_Order_Support| App
+    CSStaff -->|Mailbox_B2B_Orders| App
+    ProdClerk -->|Production_Tracking| App
+    InvStaff -->|Inventory_Transfers| App
+    LogStaff -->|Delivery_Scheduling| App
+    FinStaff -->|AR_AP_Reports| App
+    Admin -->|Full_Access| App
+    Supplier -->|Material_Delivery| InvStaff

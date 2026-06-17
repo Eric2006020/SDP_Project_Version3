@@ -1,0 +1,24 @@
+erDiagram
+    CUSTOMER ||--o{ ORDER : places
+    CUSTOMER ||--o{ ADDRESS : has
+    CUSTOMER ||--o{ MESSAGE : sends
+    CUSTOMER {
+        int customer_id PK
+        string email
+        string tier
+        string company_name
+    }
+    ORDER ||--|{ ORDER_ITEM : contains
+    ORDER ||--o| PAYMENT : has
+    ORDER ||--o| DELIVERY : has
+    ORDER_ITEM ||--o| SERIAL_NUMBER : assigned
+    PRODUCT ||--o{ ORDER_ITEM : referenced
+  PRODUCT {
+        int product_id PK
+        string name
+        decimal base_price
+    }
+    ORDER_ITEM ||--o{ PRODUCTION_STEP : tracks
+    MATERIAL ||--o{ MATERIAL_REQUEST : requested
+    TRANSFER_FORM ||--o{ TRANSFER_ITEM : contains
+    DELIVERY ||--o| DELIVERY_NOTE : generates

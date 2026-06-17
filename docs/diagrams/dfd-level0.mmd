@@ -1,0 +1,7 @@
+flowchart LR
+    Customer[Customer] -->|Orders_Messages| P0[PLF_System]
+    Staff[Staff] -->|Manage_Process| P0
+    P0 -->|Receipts_Status| Customer
+    P0 -->|Reports_Alerts| Staff
+    P0 -->|Purchase_Orders| Supplier[Supplier]
+    Supplier -->|Materials| P0

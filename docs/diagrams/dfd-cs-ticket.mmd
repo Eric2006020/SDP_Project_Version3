@@ -1,0 +1,8 @@
+flowchart TD
+    Customer[Customer] -->|1_Message| P1[Process_Support_Ticket]
+    P1 -->|2_Store| D1[(Messages_DB)]
+    CSStaff[CS_Staff] -->|3_Read_Reply| P1
+    P1 -->|4_Link_Order| P2[Edit_Order]
+    P2 -->|5_Update| D2[(Orders_DB)]
+    P1 -->|6_Notify| Customer
+    Customer -->|7_Resolve| P1
